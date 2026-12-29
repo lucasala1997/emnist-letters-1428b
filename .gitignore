@@ -1,0 +1,25 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+# environments and caches
+.venv/
+venv/
+env/
+env_*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# system files
+.DS_Store
+# local data, logs and archives
+data/
+logs/
+*.log
+*.gz
+*.tgz
+*.zip
+*.npz

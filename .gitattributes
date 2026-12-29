@@ -1,0 +1,2 @@
+# frozen.py holds raw Latin-1 bytes: never convert line endings or encoding.
+frozen.py -text -diff
